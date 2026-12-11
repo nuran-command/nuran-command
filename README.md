@@ -1,73 +1,118 @@
 <div align="center">
-  <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00ADD8&height=200&section=header&text=NURDAN%20&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineer%20|%20System%20Architect&descAlignY=55&descAlign=50" />
-</p>
-  
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00ADD8&center=true&vCenter=true&width=435&lines=Hi+there,+I'm+Nurdan;Backend+Developer;Data+Engineering+Enthusiast;AI+Integration+Specialist" alt="Typing SVG" />
+  <img src="./assets/banner.svg" alt="Nurdan — Red Command Terminal" width="100%" />
+
+  <br />
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=EF4444&center=true&vCenter=true&width=580&lines=%3E+Building+high-performance+backend+systems;%3E+Designing+scalable+data+%26+AI+pipelines;%3E+Shipping+clean+APIs+in+Go%2C+Python+%26+Node.js" alt="Typing SVG" />
 </div>
 
-### 📂 About Me
-I am a Backend Developer and Data Engineering enthusiast based in Astana. I specialize in building high-performance systems with **Go**, **Python**, and **Node.js**, with a strong focus on AI integration and scalable architecture.
+---
+
+### `>_ ./whoami`
+
+I am a **Backend Developer** and **Data Engineering** enthusiast based in **Astana** (Astana IT University). I specialize in building high-performance systems with **Go**, **Python**, and **Node.js**, with a strong focus on **AI integration** and **scalable architecture**.
 
 ---
 
-### 💻 Programming Languages
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+### `>_ ls ./tech-stack`
 
-### 🏗️ Backend & API Development
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=google-cloud&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23C1E112?style=for-the-badge&logo=swagger&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+#### Programming Languages
+![Go](https://img.shields.io/badge/Go-14161D?style=for-the-badge&logo=go&logoColor=EF4444)
+![Python](https://img.shields.io/badge/Python-14161D?style=for-the-badge&logo=python&logoColor=EF4444)
+![C++](https://img.shields.io/badge/C%2B%2B-14161D?style=for-the-badge&logo=c%2B%2B&logoColor=EF4444)
+![Java](https://img.shields.io/badge/Java-14161D?style=for-the-badge&logo=openjdk&logoColor=EF4444)
+![TypeScript](https://img.shields.io/badge/TypeScript-14161D?style=for-the-badge&logo=typescript&logoColor=EF4444)
+![JavaScript](https://img.shields.io/badge/JavaScript-14161D?style=for-the-badge&logo=javascript&logoColor=EF4444)
+![HTML5](https://img.shields.io/badge/HTML5-14161D?style=for-the-badge&logo=html5&logoColor=EF4444)
+![CSS3](https://img.shields.io/badge/CSS3-14161D?style=for-the-badge&logo=css3&logoColor=EF4444)
 
-### 🗄️ Databases & Storage
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
+#### Backend & API Development
+![Node.js](https://img.shields.io/badge/Node.js-14161D?style=for-the-badge&logo=node.js&logoColor=EF4444)
+![Express.js](https://img.shields.io/badge/Express.js-14161D?style=for-the-badge&logo=express&logoColor=EF4444)
+![FastAPI](https://img.shields.io/badge/FastAPI-14161D?style=for-the-badge&logo=fastapi&logoColor=EF4444)
+![REST API](https://img.shields.io/badge/REST_API-14161D?style=for-the-badge&logo=google-cloud&logoColor=EF4444)
+![Swagger](https://img.shields.io/badge/Swagger-14161D?style=for-the-badge&logo=swagger&logoColor=EF4444)
+![JWT](https://img.shields.io/badge/JWT-14161D?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=EF4444)
 
-### 📊 Data Science & AI
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
+#### Databases & Storage
+![MongoDB](https://img.shields.io/badge/MongoDB-14161D?style=for-the-badge&logo=mongodb&logoColor=EF4444)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14161D?style=for-the-badge&logo=postgresql&logoColor=EF4444)
+![MySQL](https://img.shields.io/badge/MySQL-14161D?style=for-the-badge&logo=mysql&logoColor=EF4444)
+![SQLite](https://img.shields.io/badge/SQLite-14161D?style=for-the-badge&logo=sqlite&logoColor=EF4444)
+![Firebase](https://img.shields.io/badge/Firebase-14161D?style=for-the-badge&logo=Firebase&logoColor=EF4444)
 
-### 🛠️ Tools, OS & Infrastructure
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E9433F?style=for-the-badge&logo=ubuntu&logoColor=white) ![macOS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=apple&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white) ![Homebrew](https://img.shields.io/badge/Homebrew-FBB52B?style=for-the-badge&logo=Homebrew&logoColor=black) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+#### Data Science & AI
+![Pandas](https://img.shields.io/badge/Pandas-14161D?style=for-the-badge&logo=pandas&logoColor=EF4444)
+![NumPy](https://img.shields.io/badge/NumPy-14161D?style=for-the-badge&logo=numpy&logoColor=EF4444)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-14161D?style=for-the-badge&logo=Matplotlib&logoColor=EF4444)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-14161D?style=for-the-badge&logo=google-gemini&logoColor=EF4444)
+![OpenAI](https://img.shields.io/badge/OpenAI-14161D?style=for-the-badge&logo=openai&logoColor=EF4444)
+![Anaconda](https://img.shields.io/badge/Anaconda-14161D?style=for-the-badge&logo=anaconda&logoColor=EF4444)
 
-### 💻 Coding Platforms & IDEs
-![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black) ![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![GoLand](https://img.shields.io/badge/GoLand-000000?style=for-the-badge&logo=goland&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
+#### Tools, OS & Infrastructure
+![Docker](https://img.shields.io/badge/Docker-14161D?style=for-the-badge&logo=docker&logoColor=EF4444)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14161D?style=for-the-badge&logo=githubactions&logoColor=EF4444)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-14161D?style=for-the-badge&logo=ubuntu&logoColor=EF4444)
+![macOS](https://img.shields.io/badge/macOS-14161D?style=for-the-badge&logo=apple&logoColor=EF4444)
+![Postman](https://img.shields.io/badge/Postman-14161D?style=for-the-badge&logo=postman&logoColor=EF4444)
+![npm](https://img.shields.io/badge/npm-14161D?style=for-the-badge&logo=npm&logoColor=EF4444)
+![Homebrew](https://img.shields.io/badge/Homebrew-14161D?style=for-the-badge&logo=Homebrew&logoColor=EF4444)
+![Canva](https://img.shields.io/badge/Canva-14161D?style=for-the-badge&logo=Canva&logoColor=EF4444)
 
----
-
----
-
-### 🚀 Technical Metrics
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nuran-command&theme=tokyo-night&area=true&hide_border=true" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,py,cpp,js,ts,nodejs,mongodb,postgres,docker,githubactions,linux,apple,vscode,idea,postman&theme=dark" />
-</p>
-
----
-
-### 📊 Repository Insights
-<p align="center">
-  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=nuran-command&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=nuran-command&layout=compact&theme=tokyonight&hide_border=true" width="45%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nuran-command&theme=tokyonight" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nuran-command&theme=tokyonight&hide_border=true" width="100%" />
-</p>
-
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nuran-command&theme=tokyonight&utcOffset=5" width="100%" />
-</p>
-
-### 📄 Resume
-[📝 View My Resume](https://drive.google.com/file/d/1m-U7pIKUxtxy76iw9wKG9Eh_W7isF4PN/view?usp=sharing)
+#### Coding Platforms & IDEs
+![LeetCode](https://img.shields.io/badge/LeetCode-14161D?style=for-the-badge&logo=LeetCode&logoColor=EF4444)
+![Codewars](https://img.shields.io/badge/Codewars-14161D?style=for-the-badge&logo=codewars&logoColor=EF4444)
+![VS Code](https://img.shields.io/badge/VS_Code-14161D?style=for-the-badge&logo=visual-studio-code&logoColor=EF4444)
+![GoLand](https://img.shields.io/badge/GoLand-14161D?style=for-the-badge&logo=goland&logoColor=EF4444)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-14161D?style=for-the-badge&logo=intellij-idea&logoColor=EF4444)
 
 ---
 
-### 📬 Contact
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/nrnlx)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nurdanzanabaev@gmail.com)
+### `>_ ./snake --theme=crimson`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nuran-command/nuran-command/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nuran-command/nuran-command/output/github-snake-light.svg" />
+    <img alt="Crimson GitHub Contribution Snake" src="https://raw.githubusercontent.com/nuran-command/nuran-command/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+---
+
+### `>_ ./telemetry --stats`
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nuran-command&bg_color=0D1117&color=F3F4F6&line=EF4444&point=FCA5A5&area=true&area_color=7F1D1D&title_color=EF4444&hide_border=true" width="100%" alt="Activity Graph" />
+
+  <br /><br />
+
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=nuran-command&show_icons=true&count_private=true&bg_color=0D1117&title_color=EF4444&icon_color=F87171&text_color=E5E7EB&border_color=3F1D24&ring_color=EF4444" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=nuran-command&layout=compact&bg_color=0D1117&title_color=EF4444&text_color=E5E7EB&border_color=3F1D24" width="45%" alt="Top Languages" />
+
+  <br /><br />
+
+  <img src="https://streak-stats.demolab.com/?user=nuran-command&background=0D1117&border=3F1D24&stroke=3F1D24&ring=EF4444&fire=EF4444&currStreakNum=F3F4F6&sideNums=F3F4F6&currStreakLabel=F87171&sideLabels=F87171&dates=9CA3AF" width="100%" alt="GitHub Streak" />
+</div>
+
+---
+
+### `>_ ./connect`
+
+<div align="center">
+  <a href="https://drive.google.com/file/d/1m-U7pIKUxtxy76iw9wKG9Eh_W7isF4PN/view?usp=sharing">
+    <img src="https://img.shields.io/badge/View_Resume-DC2626?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
+  </a>
+  <a href="https://t.me/nrnlx">
+    <img src="https://img.shields.io/badge/Telegram-14161D?style=for-the-badge&logo=telegram&logoColor=EF4444" alt="Telegram" />
+  </a>
+  <a href="mailto:nurdanzanabaev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-14161D?style=for-the-badge&logo=gmail&logoColor=EF4444" alt="Email" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/footer.svg" alt="Terminal Footer" width="100%" />
+</div>

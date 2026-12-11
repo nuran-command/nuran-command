@@ -1,0 +1,294 @@
+<svg width="1100" height="320" viewBox="0 0 1100 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1100" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="60%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#14090D"/>
+    </linearGradient>
+
+    <radialGradient id="crimsonGlow" cx="0.82" cy="0.56" r="0.45">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#7F1D1D" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B0D12" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="leftAmbient" cx="0.18" cy="0.48" r="0.35">
+      <stop offset="0%" stop-color="#991B1B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B0D12" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="wordmarkGrad" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#FCA5A5"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+
+    <linearGradient id="topSweepGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#EF4444" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#FCA5A5" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#DC2626" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad" x1="740" y1="0" x2="1065" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7F1D1D" stop-opacity="0.15"/>
+      <stop offset="45%" stop-color="#EF4444" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#FCA5A5" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#DC2626" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <!-- Subtle Dot Grid -->
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#EF4444" fill-opacity="0.1"/>
+    </pattern>
+
+    <!-- Subtle Scanline Pattern -->
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.035"/>
+    </pattern>
+
+    <!-- Glow Filter -->
+    <filter id="redGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1098" height="318" rx="14"/>
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace;
+      }
+      .sans {
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      }
+
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.08; }
+      }
+      .cursor {
+        animation: blinkCursor 1.05s steps(1, end) infinite;
+      }
+
+      @keyframes sweepX {
+        0% { transform: translateX(-420px); }
+        100% { transform: translateX(1120px); }
+      }
+      .top-sweep {
+        animation: sweepX 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.85); }
+      }
+      .live-dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseDot 1.8s ease-in-out infinite;
+      }
+
+      @keyframes fadeLine {
+        0% { opacity: 0; transform: translateY(6px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      .line-1 { opacity: 0; animation: fadeLine 0.6s ease-out 0.15s forwards; }
+      .line-2 { opacity: 0; animation: fadeLine 0.6s ease-out 0.45s forwards; }
+      .line-3 { opacity: 0; animation: fadeLine 0.6s ease-out 0.75s forwards; }
+
+      @keyframes radarExpand {
+        0% { transform: scale(0.75); opacity: 0.75; }
+        100% { transform: scale(1.38); opacity: 0; }
+      }
+      .radar-pulse-1 {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: radarExpand 3.2s ease-out infinite;
+      }
+      .radar-pulse-2 {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: radarExpand 3.2s ease-out 1.6s infinite;
+      }
+
+      @keyframes spinSlow {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      .orbit {
+        transform-origin: 905px 180px;
+        animation: spinSlow 11s linear infinite;
+      }
+      .orbit-rev {
+        transform-origin: 905px 180px;
+        animation: spinSlow 18s linear reverse infinite;
+      }
+
+      @keyframes waveFlow {
+        0% { stroke-dashoffset: 380; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .telemetry-wave {
+        stroke-dasharray: 120 70;
+        animation: waveFlow 2.6s linear infinite;
+      }
+
+      @keyframes scanShimmer {
+        0% { transform: translateY(-40px); opacity: 0; }
+        25% { opacity: 0.04; }
+        75% { opacity: 0.04; }
+        100% { transform: translateY(320px); opacity: 0; }
+      }
+      .shimmer-bar {
+        animation: scanShimmer 6.5s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Main Clipped Terminal Card -->
+  <g clip-path="url(#cardClip)">
+    <!-- Base Surfaces & Glows -->
+    <rect x="0" y="0" width="1100" height="320" fill="url(#bgGrad)"/>
+    <rect x="0" y="42" width="1100" height="278" fill="url(#dotGrid)"/>
+    <rect x="0" y="0" width="1100" height="320" fill="url(#leftAmbient)"/>
+    <rect x="0" y="0" width="1100" height="320" fill="url(#crimsonGlow)"/>
+    <rect x="0" y="42" width="1100" height="278" fill="url(#scanlines)"/>
+
+    <!-- Subtle Vertical Shimmer -->
+    <rect class="shimmer-bar" x="0" y="0" width="1100" height="36" fill="#EF4444" fill-opacity="0.04"/>
+
+    <!-- Terminal Title Bar -->
+    <rect x="0" y="0" width="1100" height="42" fill="#14161D"/>
+    <line x1="0" y1="42" x2="1100" y2="42" stroke="#2A1419" stroke-width="1"/>
+
+    <!-- Traffic Lights (Crimson / Charcoal Palette) -->
+    <circle cx="28" cy="21" r="6" fill="#EF4444" filter="url(#redGlow)"/>
+    <circle cx="50" cy="21" r="6" fill="#991B1B"/>
+    <circle cx="72" cy="21" r="6" fill="#374151"/>
+
+    <!-- Centered Terminal Header Title -->
+    <text x="550" y="25" text-anchor="middle" class="mono" font-size="13" fill="#9CA3AF" letter-spacing="0.4">
+      nuran@astana: ~/nuran-command — zsh
+    </text>
+
+    <!-- Status Pill Right -->
+    <g transform="translate(966, 11)">
+      <rect width="110" height="20" rx="10" fill="#1F0D12" stroke="#5B1B24" stroke-width="1"/>
+      <circle class="live-dot" cx="14" cy="10" r="3.5" fill="#EF4444"/>
+      <text x="25" y="13.5" class="mono" font-size="10.5" font-weight="600" fill="#FCA5A5" letter-spacing="0.8">ONLINE</text>
+    </g>
+
+    <!-- Animated Top Edge Crimson Highlight Sweep -->
+    <rect class="top-sweep" x="0" y="0" width="380" height="2.2" fill="url(#topSweepGrad)"/>
+
+    <!-- Left Content Column -->
+    <g transform="translate(48, 78)">
+      <!-- Prompt Line -->
+      <text x="0" y="0" class="mono" font-size="13.5" fill="#EF4444" font-weight="600">$</text>
+      <text x="16" y="0" class="mono" font-size="13.5" fill="#9CA3AF">./nuran-command --init --profile</text>
+
+      <!-- Hero Wordmark + Blinking Cursor -->
+      <text x="0" y="62" class="sans" font-size="56" font-weight="800" letter-spacing="4" fill="url(#wordmarkGrad)" filter="url(#redGlow)">NURDAN</text>
+      <rect class="cursor" x="282" y="22" width="16" height="44" rx="2" fill="#EF4444" filter="url(#redGlow)"/>
+
+      <!-- Subtitle -->
+      <text x="2" y="96" class="mono" font-size="15.5" font-weight="600" fill="#F87171" letter-spacing="0.8">
+        Backend Engineer  //  Data Engineering  //  AI Systems
+      </text>
+
+      <!-- Divider Accent -->
+      <rect x="2" y="114" width="540" height="1" fill="#2A1419"/>
+      <rect x="2" y="114" width="110" height="1.5" fill="#EF4444"/>
+
+      <!-- Staggered System Status Lines -->
+      <g class="line-1" transform="translate(2, 144)">
+        <circle cx="5" cy="-4" r="3" fill="#EF4444"/>
+        <text x="18" y="0" class="mono" font-size="13" fill="#EF4444" font-weight="700">[OK]</text>
+        <text x="58" y="0" class="mono" font-size="13" fill="#9CA3AF">core_stack</text>
+        <text x="148" y="0" class="mono" font-size="13" fill="#6B7280">::</text>
+        <text x="170" y="0" class="mono" font-size="13" fill="#F3F4F6">Go · Python · Node.js · TypeScript</text>
+      </g>
+
+      <g class="line-2" transform="translate(2, 172)">
+        <circle cx="5" cy="-4" r="3" fill="#DC2626"/>
+        <text x="18" y="0" class="mono" font-size="13" fill="#EF4444" font-weight="700">[OK]</text>
+        <text x="58" y="0" class="mono" font-size="13" fill="#9CA3AF">focus</text>
+        <text x="148" y="0" class="mono" font-size="13" fill="#6B7280">::</text>
+        <text x="170" y="0" class="mono" font-size="13" fill="#F3F4F6">High-Performance APIs · Scalable Architecture · AI</text>
+      </g>
+
+      <g class="line-3" transform="translate(2, 200)">
+        <circle cx="5" cy="-4" r="3" fill="#991B1B"/>
+        <text x="18" y="0" class="mono" font-size="13" fill="#EF4444" font-weight="700">[OK]</text>
+        <text x="58" y="0" class="mono" font-size="13" fill="#9CA3AF">node</text>
+        <text x="148" y="0" class="mono" font-size="13" fill="#6B7280">::</text>
+        <text x="170" y="0" class="mono" font-size="13" fill="#F3F4F6">Astana, Kazakhstan (UTC+5) · Astana IT University</text>
+      </g>
+    </g>
+
+    <!-- Right-Side Crimson Telemetry & Radar Motif (x: 740..1070) -->
+    <g>
+      <!-- Subtle Panel Separator -->
+      <line x1="726" y1="64" x2="726" y2="294" stroke="#2A1419" stroke-width="1" stroke-dasharray="4 4"/>
+
+      <!-- Crosshairs -->
+      <line x1="775" y1="180" x2="1035" y2="180" stroke="#3F1D24" stroke-width="1"/>
+      <line x1="905" y1="68" x2="905" y2="292" stroke="#3F1D24" stroke-width="1"/>
+
+      <!-- Concentric Static Radar Rings -->
+      <circle cx="905" cy="180" r="108" stroke="#2A1419" stroke-width="1"/>
+      <circle cx="905" cy="180" r="78" stroke="#3F1D24" stroke-width="1" stroke-dasharray="6 5"/>
+      <circle cx="905" cy="180" r="48" stroke="#5B1B24" stroke-width="1"/>
+
+      <!-- Pulsing Radar Rings -->
+      <circle class="radar-pulse-1" cx="905" cy="180" r="76" stroke="#EF4444" stroke-width="1.4"/>
+      <circle class="radar-pulse-2" cx="905" cy="180" r="76" stroke="#DC2626" stroke-width="1.2"/>
+
+      <!-- Orbiting Nodes -->
+      <g class="orbit">
+        <circle cx="905" cy="102" r="4" fill="#FCA5A5" filter="url(#redGlow)"/>
+        <path d="M 905 72 A 108 108 0 0 1 982 104" stroke="#EF4444" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <g class="orbit-rev">
+        <circle cx="905" cy="228" r="3" fill="#EF4444"/>
+        <path d="M 857 180 A 48 48 0 0 0 905 228" stroke="#F87171" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Glowing Crimson Core Node -->
+      <circle cx="905" cy="180" r="16" fill="#7F1D1D" fill-opacity="0.55" filter="url(#softGlow)"/>
+      <circle cx="905" cy="180" r="9" fill="#DC2626" stroke="#FCA5A5" stroke-width="1.5"/>
+      <circle cx="905" cy="180" r="3.5" fill="#FFFFFF"/>
+
+      <!-- Animated Telemetry Pulse Waveform -->
+      <path d="M 744 268 L 792 268 L 808 256 L 822 280 L 838 242 L 854 286 L 870 268 L 936 268 L 950 250 L 964 284 L 980 236 L 996 278 L 1012 268 L 1066 268"
+            stroke="#3F1D24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="telemetry-wave"
+            d="M 744 268 L 792 268 L 808 256 L 822 280 L 838 242 L 854 286 L 870 268 L 936 268 L 950 250 L 964 284 L 980 236 L 996 278 L 1012 268 L 1066 268"
+            stroke="url(#waveGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#redGlow)"/>
+
+      <!-- Telemetry Label -->
+      <text x="905" y="302" text-anchor="middle" class="mono" font-size="10" fill="#9CA3AF" letter-spacing="1.4">
+        SYS.TELEMETRY // ACTIVE
+      </text>
+    </g>
+  </g>
+
+  <!-- Outer Crimson Border -->
+  <rect x="1" y="1" width="1098" height="318" rx="14" stroke="#3F1D24" stroke-width="1.5"/>
+</svg>

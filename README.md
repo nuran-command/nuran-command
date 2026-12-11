@@ -3,7 +3,7 @@
 
   <br />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=EF4444&center=true&vCenter=true&width=580&lines=%3E+Building+high-performance+backend+systems;%3E+Designing+scalable+data+%26+AI+pipelines;%3E+Shipping+clean+APIs+in+Go%2C+Python+%26+Node.js" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=EF4444&center=true&vCenter=true&width=650&lines=%3E+Building+high-performance+backend+systems;%3E+Designing+scalable+data+%26+AI+pipelines;%3E+Shipping+clean+APIs+in+Go%2C+Python+%26+Node.js" alt="Typing SVG" />
 </div>
 
 ---
@@ -72,9 +72,9 @@ I am a **Backend Developer** and **Data Engineering** enthusiast based in **Asta
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nuran-command/nuran-command/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nuran-command/nuran-command/output/github-snake-light.svg" />
-    <img alt="Crimson GitHub Contribution Snake" src="https://raw.githubusercontent.com/nuran-command/nuran-command/output/github-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nuran-command/nuran-command/output/github-snake-dark.svg?v=1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nuran-command/nuran-command/output/github-snake-light.svg?v=1" />
+    <img alt="Crimson GitHub Contribution Snake" src="https://raw.githubusercontent.com/nuran-command/nuran-command/output/github-snake-dark.svg?v=1" width="100%" />
   </picture>
 </div>
 
